@@ -17,3 +17,17 @@
 .team-member-content {
   padding: 32px 16px;
 }
+
+.team-member-position {
+  margin-bottom: 8px;
+}
+
+.team-social-list {
+  justify-content: center;
+  gap: 24px;
+}
+
+.team-social-list .social-anchor:hover,
+.team-social-list .social-anchor:focus {
+  background-color: #404bbf;
+}

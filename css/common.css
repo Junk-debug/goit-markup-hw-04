@@ -82,3 +82,22 @@ ul {
 .card-image {
   display: block;
 }
+
+.social-list {
+  display: flex;
+}
+
+.social-anchor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-icon {
+  fill: #f4f4fd;
+}
