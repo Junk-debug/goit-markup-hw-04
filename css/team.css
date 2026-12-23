@@ -1,0 +1,19 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-member {
+  flex-basis: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.team-member-content {
+  padding: 32px 16px;
+}

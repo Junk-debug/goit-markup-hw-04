@@ -1,0 +1,52 @@
+.top-bar {
+  border-bottom: 1px solid #e7e9fc;
+  background-color: #fff;
+}
+
+/* The design draws the border inside the 72px header, over the links. */
+.top-bar-container {
+  display: flex;
+  margin-bottom: -1px;
+}
+
+.top-bar-logo {
+  margin-right: 76px;
+  padding: 24px 0;
+  color: #2e2f42;
+}
+
+.navigation-list,
+.contacts-list {
+  display: flex;
+  gap: 40px;
+}
+
+.navigation-anchor {
+  display: block;
+  padding: 24px 0;
+  font-weight: 500;
+  text-decoration: none;
+  color: #2e2f42;
+}
+
+.navigation-anchor:hover,
+.navigation-anchor:focus {
+  color: #404bbf;
+}
+
+.contacts {
+  margin-left: auto;
+  font-style: normal;
+}
+
+.contacts-anchor {
+  display: block;
+  padding: 24px 0;
+  text-decoration: none;
+  color: #434455;
+}
+
+.contacts-anchor:hover,
+.contacts-anchor:focus {
+  color: #404bbf;
+}

@@ -1,0 +1,16 @@
+.bottom-bar {
+  padding: 100px 0;
+  color: #f4f4fd;
+  background-color: #2e2f42;
+}
+
+.bottom-bar-logo {
+  display: block;
+  width: fit-content;
+  margin-bottom: 16px;
+  color: #f4f4fd;
+}
+
+.bottom-bar-text {
+  max-width: 264px;
+}
